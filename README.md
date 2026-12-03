@@ -14,7 +14,7 @@ I'm a student and aspiring software developer focused on building practical appl
 
 ## Technical Skills
 
-- **Programming:** JAVA,Python.
+- **Programming:** C,Python.
 - **Backend:** Node.js.
 - **Database:** MySQL
 - **AI:** Generative AI, LLMs, Agentic AI — currently learning
