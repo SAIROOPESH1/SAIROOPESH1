@@ -61,14 +61,6 @@ B.Tech Computer Science & Engineering student at **K L Deemed to be University**
 
 ---
 
-### 📊 GitHub Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=SAIROOPESH1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
 <div align="center">
   <i>Open to collaborations, open-source contributions, and software/AI engineering roles!</i>
 </div>
