@@ -47,19 +47,26 @@ B.Tech Computer Science & Engineering student at **K L Deemed to be University**
 
 | Project | Description | Links |
 | :--- | :--- | :--- |
+| **AI CSV & DataFrame Analyst** | Agentic data analysis web app powered by LangChain and Pandas agents to query and extract insights from structured CSV datasets using natural language. | [Live App](https://ai-dataframe-analyst-1.streamlit.app/) • [Repository](https://github.com/SAIROOPESH1/ai-dataframe-analyst) |
 | **Advanced Face & Eye Detection** | Real-time computer vision web application built with Python, OpenCV/MediaPipe, and Streamlit for facial and eye landmark detection. | [Live App](https://advanced-face-eye-detection.streamlit.app/) |
 | **Volunteer Management System** | Python and Streamlit web application designed to streamline volunteer registration, coordination, and task tracking. | [Repository](https://github.com/SAIROOPESH1/volunteer-management-system) |
-| **AI CSV & DataFrame Analyst** | Agentic data analysis app powered by LangChain and Pandas agents to query and extract insights from structured CSV datasets using natural language. | `Python` • `LangChain` • `Streamlit` |
 
 ---
 
 ### 📜 Certifications & Training
 
 - **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services
-- **Generative AI & Agentic AI Training** — Naresh it Technologies
+- **Generative AI & Agentic AI Training** — Naresh i Technologies
 - **Scrum Fundamentals Certified (SFC™)** — SCRUMstudy
 
 ---
+
+### 📊 GitHub Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=SAIROOPESH1&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
 ---
 
 <div align="center">
