@@ -56,18 +56,10 @@ B.Tech Computer Science & Engineering student at **K L Deemed to be University**
 ### 📜 Certifications & Training
 
 - **AWS Certified Cloud Practitioner (CLF-C02)** — Amazon Web Services
-- **Generative AI & Agentic AI Training** — Naresh i Technologies
+- **Generative AI & Agentic AI Training** — Naresh it Technologies
 - **Scrum Fundamentals Certified (SFC™)** — SCRUMstudy
 
 ---
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=SAIROOPESH1&show_icons=true&theme=tokyonight&hide_border=true" alt="Sai Roopesh's GitHub Stats" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SAIROOPESH1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
-
 ---
 
 <div align="center">
