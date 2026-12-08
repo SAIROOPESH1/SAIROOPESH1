@@ -22,16 +22,3 @@ I'm a student and aspiring software developer focused on building practical appl
 ## Featured Projects
 
 - **MediCare Health Platform** — A healthcare appointment and billing platform built with Node.js, MySQL, and a microservices architecture.
-- **Full Stack Learning** — Practice programs, exercises, and mini-projects.
-- **Generative AI Learning** — Notes, experiments, and practical examples.
-- **Agentic AI Learning** — Notes and projects exploring AI agents and tool use.
-
-## Learning Repositories
-
-- [Full Stack Development](https://github.com/SAIROOPESH1/full-stack-development)
-- [Generative AI Learning](https://github.com/SAIROOPESH1/generative-ai-learning)
-- [Agentic AI Learning](https://github.com/SAIROOPESH1/agentic-ai-learning)
-
----
-
-*Learning consistently, building practically, and improving every day.*
